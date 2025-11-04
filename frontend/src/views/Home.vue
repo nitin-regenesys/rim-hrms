@@ -32,30 +32,30 @@ const quickLinks = [
 		title: __("Request Attendance"),
 		route: "AttendanceRequestFormView",
 	},
-	{
-		icon: markRaw(ShiftIcon),
-		title: __("Request a Shift"),
-		route: "ShiftRequestFormView",
-	},
+	// {
+	// 	icon: markRaw(ShiftIcon),
+	// 	title: __("Request a Shift"),
+	// 	route: "ShiftRequestFormView",
+	// },
 	{
 		icon: markRaw(LeaveIcon),
 		title: __("Request Leave"),
 		route: "LeaveApplicationFormView",
 	},
-	{
-		icon: markRaw(ExpenseIcon),
-		title: __("Claim an Expense"),
-		route: "ExpenseClaimFormView",
-	},
-	{
-		icon: markRaw(EmployeeAdvanceIcon),
-		title: __("Request an Advance"),
-		route: "EmployeeAdvanceFormView",
-	},
-	{
-		icon: markRaw(SalaryIcon),
-		title: __("View Salary Slips"),
-		route: "SalarySlipsDashboard",
-	},
+	// {
+	// 	icon: markRaw(ExpenseIcon),
+	// 	title: __("Claim an Expense"),
+	// 	route: "ExpenseClaimFormView",
+	// },
+	// {
+	// 	icon: markRaw(EmployeeAdvanceIcon),
+	// 	title: __("Request an Advance"),
+	// 	route: "EmployeeAdvanceFormView",
+	// },
+	// {
+	// 	icon: markRaw(SalaryIcon),
+	// 	title: __("View Salary Slips"),
+	// 	route: "SalarySlipsDashboard",
+	// },
 ]
 </script>
